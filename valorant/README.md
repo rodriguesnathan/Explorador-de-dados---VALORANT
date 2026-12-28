@@ -1,4 +1,4 @@
-# VALORANT Explorer
+# Explorador de dados - VALORANT
 
 Projeto desenvolvido em Python para consultar e explorar informações dos agentes do VALORANT através da [Valorant API](https://valorant-api.com/).
 
