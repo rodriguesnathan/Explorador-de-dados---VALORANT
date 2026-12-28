@@ -1,6 +1,6 @@
-# %%
 
-# Puxando dados da API e transformando em arquivo Python, para DICT
+
+# Puxando dados da API e transformando em arquivo JSON.
 from collections import Counter
 import random
 import requests
