@@ -26,7 +26,7 @@ Com base nos conhecimentos adquiridos no curso **TEOMEWHY**:
 ## Tecnologias utilizadas
 
 - Python
-- Requests e bibliotecas simples
+- Requests, random e collections
 - Valorant API
 
 ## Como executar
